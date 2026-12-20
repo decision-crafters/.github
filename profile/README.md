@@ -1,4 +1,9 @@
-# Decision Crafters | Decision Architecture for AI & Platform Leaders
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dc-logo-horizontal-white.svg">
+  <img src="./assets/dc-logo-horizontal-navy.svg" alt="Decision Crafters" width="380">
+</picture>
+
+# Decision Architecture for AI & Platform Leaders
 
 Should an AI agent be allowed to deploy a change, or should it stop after opening a pull request? Decision Crafters helps technology leaders and architects frame decisions like this, compare alternatives, and identify the smallest responsible next step.
 
