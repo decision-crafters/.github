@@ -1,30 +1,35 @@
 # Decision Crafters | Decision Architecture for AI & Platform Leaders
 
-Decision Crafters helps AI and platform leaders, solution architects, and builders make better decisions about governed AI systems. We publish method notes, decision briefs, and hypotheses on the architectures and operating patterns shaping this work.
+Should an AI agent be allowed to deploy a change, or should it stop after opening a pull request? Decision Crafters helps technology leaders and architects frame decisions like this, compare alternatives, and identify the smallest responsible next step.
 
 ## What we do
 
-We explore agent harness architectures, the AI-human breakpoint, governed AI systems, and when a business needs an AI operating-system pattern.
+We study how teams design and govern AI systems, from a single agent to a shared platform.
+
+- **Agent harnesses** — Which tools, permissions, and checks does the agent need for its task?
+- **Human oversight** — Where should the agent pause, and what evidence does a reviewer need to approve the next action?
+- **Platform design** — When do teams need a shared AI operating system, and when are controls within each application enough?
 
 ## Featured work
 
-- [Persona Studio](https://github.com/decision-crafters/Persona-Studio) — Grounded conversations with AI personas.
-- **Project placeholder** — Details to be added.
-- **Project placeholder** — Details to be added.
-- **Project placeholder** — Details to be added.
+[**Persona Studio**](https://github.com/decision-crafters/Persona-Studio) lets you build AI personas that answer from sources you provide, cite the passages they use, and ask for approval before taking action.
+
+[future-project-1]: # "Add an original public Decision Crafters project here"
+[future-project-2]: # "Add an original public Decision Crafters project here"
+[future-project-3]: # "Add an original public Decision Crafters project here"
 
 ## What we publish
 
-- **Method notes** — Practical approaches to designing AI and platform decisions.
-- **Decision briefs** — Clear framing for consequential architecture choices.
-- **Hypotheses** — Questions and propositions to test about emerging AI patterns.
+- **Method notes** explain how to frame a decision and evaluate the options.
+- **Decision briefs** compare alternatives, trade-offs, and the evidence behind a recommendation.
+- **Hypotheses** describe what we expect to happen and what would change our minds.
 
 ## Principles
 
-- **Decision architecture** — Make important choices explicit and actionable.
-- **Governed AI** — Build for accountability, oversight, and control.
-- **Evidence over opinion** — Ground decisions in observable evidence and clear reasoning.
+- **Decision architecture** — Name the decision, who owns it, and what would justify revisiting it.
+- **Governed AI** — Define what an agent can do, who can intervene, and how to trace its actions.
+- **Evidence over opinion** — Separate observations from assumptions and test the assumption most likely to change the decision.
 
 ## Connect
 
-Visit [decisioncrafters.com](https://www.decisioncrafters.com).
+[Decision Crafters](https://www.decisioncrafters.com) · [Explore the research](https://www.decisioncrafters.com/research/) · [AI & Platform Architecture Diagnostic](https://www.decisioncrafters.com/diagnostic/)
